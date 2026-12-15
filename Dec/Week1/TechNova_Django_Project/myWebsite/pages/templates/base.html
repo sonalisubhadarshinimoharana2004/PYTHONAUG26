@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}TechNova Solutions{% endblock %}</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #f4f7fb; color: #222; }
+        header { background: #101d3a; color: white; padding: 22px 8%; }
+        header h2 { display: inline-block; color: #38bdf8; }
+        nav { float: right; margin-top: 5px; }
+        nav a { color: white; text-decoration: none; margin-left: 22px; font-weight: bold; }
+        nav a:hover { color: #38bdf8; }
+        .container { min-height: 70vh; padding: 70px 10%; text-align: center; }
+        h1 { color: #101d3a; margin-bottom: 20px; }
+        h2 { margin-bottom: 12px; }
+        p { line-height: 1.8; margin-bottom: 15px; }
+        .service-box { background: white; padding: 25px; margin: 15px auto; max-width: 650px;
+            border-radius: 10px; box-shadow: 0 3px 10px #ddd; }
+        .hero { background: #dbeafe; padding: 60px 20px; border-radius: 15px; }
+        .button { display: inline-block; background: #101d3a; color: white; padding: 12px 22px;
+            border-radius: 6px; text-decoration: none; margin-top: 15px; }
+        footer { background: #101d3a; color: white; text-align: center; padding: 20px; }
+        @media(max-width: 650px) {
+            header h2 { display: block; text-align: center; }
+            nav { float: none; text-align: center; margin-top: 20px; }
+            nav a { display: inline-block; margin: 8px; }
+            .container { padding: 40px 6%; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h2>TechNova Solutions</h2>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/services/">Services</a>
+        <a href="/contact/">Contact</a>
+    </nav>
+</header>
+<main class="container">
+    {% block content %}{% endblock %}
+</main>
+<footer><p>© 2026 TechNova Solutions. All Rights Reserved.</p></footer>
+</body>
+</html>
