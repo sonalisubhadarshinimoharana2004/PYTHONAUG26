@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blog Details</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            background: white;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+        img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .btn {
+            display: inline-block;
+            background: #6c63ff;
+            color: white;
+            padding: 12px 18px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <img src="{{ blog.image }}" alt="{{ blog.title }}">
+
+    <h1>{{ blog.title }}</h1>
+
+    <p><b>Author:</b> {{ blog.author }}</p>
+    <p><b>Category:</b> {{ blog.category }}</p>
+    <p><b>Date:</b> {{ blog.date }}</p>
+
+    <hr>
+
+    <h2>Blog Content</h2>
+
+    <p>{{ blog.content }}</p>
+
+    <a href="{% url 'blogs' %}" class="btn">
+        Back to Blogs
+    </a>
+
+</div>
+
+</body>
+</html>
